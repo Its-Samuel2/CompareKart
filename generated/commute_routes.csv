@@ -1,0 +1,8 @@
+route_id,origin,destination,distance_km,metro_min,bus_min,cab_min,auto_min,bike_min
+R1,Dwarka Sector 21,Connaught Place,22.0,48,70,45,55,40
+R2,Rohini West,Cyber City,28.0,72,95,60,75,55
+R3,Saket,Nehru Place,12.0,32,50,32,38,26
+R4,Noida Sector 62,Rajiv Chowk,24.0,55,85,52,65,45
+R5,Huda City Centre,IGI Airport T3,18.0,50,70,35,45,35
+R6,Laxmi Nagar,Karol Bagh,15.0,38,55,38,42,30
+R7,Faridabad NIT,Badarpur Border,16.0,30,50,35,40,30

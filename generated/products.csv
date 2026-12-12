@@ -1,0 +1,33 @@
+product_id,brand,product_name,variant,category,subcategory,pack_size,mrp,net_qty,unit,pack_count,gst_rate,sku_key,barcode
+P001,Amul,Taaza Toned Milk,"Toned, pouch",dairy,Milk,500 ml,28.0,500.0,ml,1,0.0,amul|taaza-toned-milk|toned-pouch|500.0ml,8901000000
+P002,Amul,Gold Full Cream Milk,"Full cream, pouch",dairy,Milk,1 L,68.0,1000.0,ml,1,0.0,amul|gold-full-cream-milk|full-cream-pouch|1000.0ml,8901000001
+P003,Mother Dairy,Classic Curd,"Plain, cup",dairy,Curd,400 g,40.0,400.0,g,1,0.0,mother-dairy|classic-curd|plain-cup|400.0g,8901000002
+P004,Amul,Butter,"Salted, table",dairy,Butter,500 g,285.0,500.0,g,1,0.0,amul|butter|salted-table|500.0g,8901000003
+P005,Britannia,Whole Wheat Bread,"Whole wheat, loaf",dairy,Bakery,400 g,50.0,400.0,g,1,0.0,britannia|whole-wheat-bread|whole-wheat-loaf|400.0g,8901000004
+P006,Tata,Salt,"Iodised, free flow",staples,Salt,1 kg,28.0,1000.0,g,1,0.05,tata|salt|iodised-free-flow|1000.0g,8901000005
+P007,Aashirvaad,Select Whole Wheat Atta,"Select, chakki fresh",staples,Flour,5 kg,285.0,5000.0,g,1,0.05,aashirvaad|select-whole-wheat-atta|select-chakki-fresh|5000.0g,8901000006
+P008,Fortune,Sunlite Refined Sunflower Oil,"Refined, pouch",staples,Cooking oil,1 L,160.0,1000.0,ml,1,0.05,fortune|sunlite-refined-sunflower-oil|refined-pouch|1000.0ml,8901000007
+P009,Saffola,Gold Refined Oil,"Blend, bottle",staples,Cooking oil,1 L,190.0,1000.0,ml,1,0.05,saffola|gold-refined-oil|blend-bottle|1000.0ml,8901000008
+P010,India Gate,Classic Basmati Rice,"Classic, aged",staples,Rice,5 kg,650.0,5000.0,g,1,0.05,india-gate|classic-basmati-rice|classic-aged|5000.0g,8901000009
+P011,Tata Sampann,Unpolished Toor Dal,"Unpolished, plain",staples,Pulses,1 kg,185.0,1000.0,g,1,0.05,tata-sampann|unpolished-toor-dal|unpolished-plain|1000.0g,8901000010
+P012,Maggi,2-Minute Masala Noodles,"Masala, value pack",packaged,Noodles,12 x 70 g,168.0,840.0,g,12,0.12,maggi|2-minute-masala-noodles|masala-value-pack|840.0g,8901000011
+P013,Kellogg's,Corn Flakes,"Original, carton",packaged,Breakfast cereal,475 g,210.0,475.0,g,1,0.12,kellogg-s|corn-flakes|original-carton|475.0g,8901000012
+P014,Haldiram's,Aloo Bhujia,"Aloo, namkeen",packaged,Snacks,400 g,110.0,400.0,g,1,0.12,haldiram-s|aloo-bhujia|aloo-namkeen|400.0g,8901000013
+P015,Parle,Parle-G Glucose Biscuits,"Glucose, family pack",packaged,Biscuits,800 g,90.0,800.0,g,1,0.12,parle|parle-g-glucose-biscuits|glucose-family-pack|800.0g,8901000014
+P016,Tata Tea,Premium Leaf,"Premium, leaf",beverages,Tea,500 g,275.0,500.0,g,1,0.12,tata-tea|premium-leaf|premium-leaf|500.0g,8901000015
+P017,Nescafe,Classic Instant Coffee,"Classic, jar",beverages,Coffee,100 g,320.0,100.0,g,1,0.12,nescafe|classic-instant-coffee|classic-jar|100.0g,8901000016
+P018,Coca-Cola,Soft Drink,"Original taste, bottle",beverages,Soft drinks,1.25 L,70.0,1250.0,ml,1,0.12,coca-cola|soft-drink|original-taste-bottle|1250.0ml,8901000017
+P019,Tropicana,100% Orange Juice,No added sugar,beverages,Juice,1 L,120.0,1000.0,ml,1,0.12,tropicana|100-orange-juice|no-added-sugar|1000.0ml,8901000018
+P020,Red Bull,Energy Drink,"Original, can",beverages,Energy drinks,250 ml,125.0,250.0,ml,1,0.12,red-bull|energy-drink|original-can|250.0ml,8901000019
+P021,Dove,Cream Beauty Bathing Bar,"Cream, bar",personal_care,Bath,3 x 100 g,210.0,300.0,g,3,0.18,dove|cream-beauty-bathing-bar|cream-bar|300.0g,8901000020
+P022,Colgate,Strong Teeth Toothpaste,"Strong teeth, tube",personal_care,Oral care,200 g,105.0,200.0,g,1,0.18,colgate|strong-teeth-toothpaste|strong-teeth-tube|200.0g,8901000021
+P023,Head & Shoulders,Anti-Dandruff Shampoo,Smooth & silky,personal_care,Haircare,340 ml,340.0,340.0,ml,1,0.18,head-shoulders|anti-dandruff-shampoo|smooth-silky|340.0ml,8901000022
+P024,Nivea,Nourishing Body Milk,Very dry skin,personal_care,Skincare,400 ml,399.0,400.0,ml,1,0.18,nivea|nourishing-body-milk|very-dry-skin|400.0ml,8901000023
+P025,Surf Excel,Easy Wash Detergent Powder,Easy wash,household,Laundry,1 kg,130.0,1000.0,g,1,0.18,surf-excel|easy-wash-detergent-powder|easy-wash|1000.0g,8901000024
+P026,Vim,Dishwash Gel,Lemon,household,Dishwash,750 ml,199.0,750.0,ml,1,0.18,vim|dishwash-gel|lemon|750.0ml,8901000025
+P027,Harpic,Power Plus Toilet Cleaner,Original,household,Home care,1 L,210.0,1000.0,ml,1,0.18,harpic|power-plus-toilet-cleaner|original|1000.0ml,8901000026
+P028,Dettol,Antiseptic Liquid,Original,household,Hygiene,550 ml,230.0,550.0,ml,1,0.18,dettol|antiseptic-liquid|original|550.0ml,8901000027
+P029,Maybelline New York,Fit Me Matte Poreless Foundation,"Shade 220, natural beige",personal_care,Beauty,30 ml,549.0,30.0,ml,1,0.18,maybelline-new-york|fit-me-matte-poreless-foundation|shade-220-natural-beige|30.0ml,8901000028
+P030,Dolo,650 Paracetamol Tablets,"650 mg, strip",pharmacy,Pain relief,15 tablets,30.0,15.0,count,1,0.12,dolo|650-paracetamol-tablets|650-mg-strip|15.0count,8901000029
+P031,Volini,Pain Relief Gel,Extra strong,pharmacy,Pain relief,30 g,135.0,30.0,g,1,0.12,volini|pain-relief-gel|extra-strong|30.0g,8901000030
+P032,Pampers,All Round Protection Pants,"Medium, 7-12 kg",household,Baby care,46 pants,799.0,46.0,count,1,0.18,pampers|all-round-protection-pants|medium-7-12-kg|46.0count,8901000031

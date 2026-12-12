@@ -1,0 +1,13 @@
+platform_id,name,channel,categories,delivery_fee,free_delivery_above,platform_fee,min_order,coupon_pct,coupon_cap,eta_min,color,source
+blinkit,Blinkit,quick_commerce,dairy|staples|packaged|beverages|personal_care|household,25.0,199.0,6.0,99.0,0.05,50.0,12,#F8CB46,modelled
+zepto,Zepto,quick_commerce,dairy|staples|packaged|beverages|personal_care|household,23.0,199.0,7.0,99.0,0.06,60.0,11,#6C2BD9,modelled
+instamart,Swiggy Instamart,quick_commerce,dairy|staples|packaged|beverages|personal_care|household,27.0,199.0,8.0,99.0,0.05,50.0,15,#FC8019,modelled
+bigbasket,BigBasket,online_grocery,dairy|staples|packaged|beverages|personal_care|household,30.0,500.0,5.0,300.0,0.04,100.0,180,#84C225,modelled
+jiomart,JioMart,online_grocery,dairy|staples|packaged|beverages|personal_care|household,40.0,500.0,0.0,250.0,0.05,100.0,240,#0F3CC9,modelled
+dmart,DMart Ready,online_grocery,dairy|staples|packaged|beverages|personal_care|household,0.0,0.0,0.0,0.0,0.0,0.0,360,#F2A900,modelled
+amazon,Amazon India,marketplace,dairy|staples|packaged|beverages|personal_care|household|pharmacy,0.0,0.0,0.0,0.0,0.03,75.0,1440,#FF9900,modelled
+flipkart,Flipkart,marketplace,dairy|staples|packaged|beverages|personal_care|household,40.0,500.0,0.0,0.0,0.03,60.0,1440,#2874F0,modelled
+myntra,Myntra,beauty_fashion,personal_care,49.0,999.0,0.0,0.0,0.1,200.0,2880,#FF3F6C,modelled
+nykaa,Nykaa,beauty_fashion,personal_care,49.0,499.0,0.0,0.0,0.08,150.0,1440,#FC2779,modelled
+netmeds,Netmeds,pharmacy,pharmacy|personal_care,40.0,199.0,0.0,99.0,0.05,50.0,1440,#00A99D,modelled
+apollo,Apollo Pharmacy,pharmacy,pharmacy|personal_care,45.0,199.0,0.0,99.0,0.04,40.0,120,#0B5AA5,modelled

@@ -1,0 +1,9 @@
+source_id,name,type,status,used_for,url,notes
+SRC-PRICES,Seeded synthetic price generator,simulated,active,All product listings and 180-day price history,,"Deterministic seed 20261210. Not live quotes, not scraped. Prices are modelled on realistic Indian shelf prices."
+SRC-FEES,Platform fee model,modelled,active,"Delivery, platform fee, coupon and minimum-order rules",,"Fee rules are a transparent model of public pricing patterns, not live checkout data."
+SRC-METRO,DMRC fare table,published_tariff,active,"Delhi Metro distance-slab fares, smart-card and off-peak discounts",https://delhimetrorail.com/fare,"Slabs effective 25 Aug 2025: ₹11/21/32/43/54/64; 10% smart-card discount, 20% off-peak."
+SRC-BUS,DTC fare and pass pages,published_tariff,active,DTC bus stage fares and general all-route monthly pass,https://dtc.delhi.gov.in/dtc/get-dtc-pass,"General all-route pass ₹800 non-AC / ₹1,000 AC per month. Stage fares modelled."
+SRC-HAIL,Ride-hailing fare model,modelled,active,"Auto, bike-taxi and app-cab estimates",,Base fare + per-km + surge. No Uber/Ola/Rapido live API is used or implied.
+SRC-QCOMM,Blinkit / Zepto / Instamart,platform,no_public_api,Platform coverage only,https://blinkit.com,"No public price API. Automated collection is restricted by their terms, so this project does not scrape them."
+SRC-GROCERY,BigBasket / JioMart / DMart Ready / Amazon / Flipkart,platform,no_public_api / partner-only,Platform coverage only,,"Affiliate or seller feeds exist for some categories, but no open public price API."
+SRC-BEAUTY,Nykaa / Myntra / Netmeds / Apollo,platform,no_public_api / partner-only,Category coverage only,,"No public price API used. Included so the comparison model covers beauty, personal care and pharmacy."
